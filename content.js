@@ -373,11 +373,5 @@ window.SITE = {
         { when: { en: '2022', ja: '2022年' }, title: { en: 'HSK Level 4 (Chinese Proficiency Test, 汉语水平考试)', ja: 'HSK（汉语水平考试）4級' } }
       ]
     }
-  ],
-
-  /* ---------- ページ末尾 ---------- */
-  footer: {
-    en: 'Tristan Ryoma Fuchs · Department of Physics, The University of Tokyo',
-    ja: 'フックストリスタン龍馬｜東京大学大学院 理学系研究科 物理学専攻'
-  }
+  ]
 };

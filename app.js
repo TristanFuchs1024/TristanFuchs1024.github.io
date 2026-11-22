@@ -160,8 +160,8 @@
   document.querySelector('.sidebar').insertAdjacentHTML('afterend',
     '<div class="mobilebar"><nav class="nav" aria-label="Sections">' + navList() + '</nav>' + themeswitch() + langswitch() + '</div>');
   document.querySelector('.main .inner').innerHTML =
-    S.sections.map(section).join('') + '<footer class="site-foot">' + bi(S.footer) +
-    '<span class="foot-updated">' + bi(S.profile.updated) + '</span></footer>';   // 最終更新（スマホ表示のみ）
+    S.sections.map(section).join('') + '<footer class="site-foot">' +
+    '<span class="foot-updated">' + bi(S.profile.updated) + '</span></footer>';   // 末尾の横線。文字は最終更新だけ（スマホ表示のみ）
 
   /* ---------- サイドバーの高さ合わせ（PC表示のみ） ----------
      中身が画面より高いときは中でスクロールさせず、中身の高さのままページと一緒に上へ動き、
