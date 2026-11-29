@@ -120,7 +120,7 @@ window.SITE = {
               id: 'pres-cdsquast2026',
               when: { en: 'Nov 2026', ja: '2026年11月' },
               title: 'Development of Microscopic Methods for Calculating Characteristic Length Scales in Multiband Superconductors',
-              badges: [POSTER, UPCOMING],
+              badges: [POSTER],
               meta: AUTHORS_EN + ' — CDS × QUAST Joint Workshop: Frontiers in Correlated Quantum Matter, The University of Tokyo, Tokyo, Japan'
             },
             {
