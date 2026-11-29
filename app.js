@@ -120,7 +120,8 @@
     h += '</div>';
 
     var addr = P.email.user + ' at ' + P.email.domain;   // @ は使わない
-    h += '<div class="linkgroups">';
+    // data-nosnippet: ボタン・リンク・目次の文字を Google の検索結果の説明文に使わせない
+    h += '<div class="linkgroups" data-nosnippet>';
     h += '<div><p class="side-label">' + bi(L.contact) + '</p><ul class="pills">';
     h += '<li><button type="button" class="pill" id="mail" title="' + attr(addr) + '" data-addr="' + attr(addr) + '">' +
          '<svg class="ico-mail" viewBox="0 0 24 24"><path d="M2 5h20v14H2z M4 7v.5l8 5 8-5V7H4z M4 9.8V17h16V9.8l-8 5z"/></svg>' +
@@ -149,8 +150,8 @@
     h += '<div class="topctl">' + themeswitch() + langswitch() + '</div>';
     h += '</div>';
 
-    h += '<nav class="nav" aria-label="Sections"><p class="side-label">' + bi(L.sections) + '</p>' + navList() + '</nav>';
-    h += '<p class="foot">' + bi(P.updated) + '</p>';
+    h += '<nav class="nav" aria-label="Sections"><div data-nosnippet><p class="side-label">' + bi(L.sections) + '</p>' + navList() + '</div></nav>';
+    h += '<p class="foot"><span data-nosnippet>' + bi(P.updated) + '</span></p>';
     return h;
   }
 
@@ -158,10 +159,10 @@
   document.querySelector('.sidebar').innerHTML = sidebar();
   // スマホ表示用: 画面上部に固定される目次バー（デスクトップでは非表示）
   document.querySelector('.sidebar').insertAdjacentHTML('afterend',
-    '<div class="mobilebar"><nav class="nav" aria-label="Sections">' + navList() + '</nav>' + themeswitch() + langswitch() + '</div>');
+    '<div class="mobilebar" data-nosnippet><nav class="nav" aria-label="Sections">' + navList() + '</nav>' + themeswitch() + langswitch() + '</div>');
   document.querySelector('.main .inner').innerHTML =
     S.sections.map(section).join('') + '<footer class="site-foot">' +
-    '<span class="foot-updated">' + bi(S.profile.updated) + '</span></footer>';   // 末尾の横線。文字は最終更新だけ（スマホ表示のみ）
+    '<span class="foot-updated" data-nosnippet>' + bi(S.profile.updated) + '</span></footer>';   // 末尾の横線。文字は最終更新だけ（スマホ表示のみ）
 
   /* ---------- サイドバーの高さ合わせ（PC表示のみ） ----------
      中身が画面より高いときは中でスクロールさせず、中身の高さのままページと一緒に上へ動き、
