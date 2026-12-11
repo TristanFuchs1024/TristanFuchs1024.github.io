@@ -77,7 +77,7 @@ window.SITE = {
       { label: 'ORCID',          icon: 'orcid',   url: 'https://orcid.org/0009-0008-1109-7449', title: 'ORCID iD 0009-0008-1109-7449' },
       { label: 'Google Scholar', icon: 'scholar', url: 'https://scholar.google.com/citations?user=8yZOrnUAAAAJ' }
     ],
-    updated: { en: 'Last updated: November 2026', ja: '最終更新：2026年11月' }
+    updated: { en: 'Last updated: December 2026', ja: '最終更新：2026年12月' }
   },
 
   /* ---------- 本文の各セクション（この順番で表示され、目次もこの順） ---------- */
@@ -113,7 +113,7 @@ window.SITE = {
               id: 'pres-iqms2026',
               when: { en: 'Dec 2026', ja: '2026年12月' },
               title: 'Microscopic Calculation of Characteristic Length Scales in Multi-Band Superconductors',
-              badges: [POSTER, UPCOMING],
+              badges: [POSTER],
               meta: AUTHORS_EN + ' — International Quantum Materials Symposium (i‑QMS 2026), Phoenix Island Resort, Jeju, Korea'
             },
             {
