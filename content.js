@@ -238,7 +238,7 @@ window.SITE = {
     /* ===== 受賞 ===== */
     {
       id: 'awards',
-      title: { en: 'Awards &amp; Honors', ja: '受賞' },
+      title: { en: 'Awards', ja: '受賞' },
       type: 'entries',
       items: [
         {
