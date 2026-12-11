@@ -323,7 +323,7 @@ window.SITE = {
     /* ===== 課外活動 ===== */
     {
       id: 'experience',
-      title: { en: 'Experience', ja: '課外活動' },
+      title: { en: 'Activities', ja: '課外活動' },
       type: 'entries',
       /* 教育・企業・課外を分けずに新しい順（継続中のものが先頭） */
       items: [
