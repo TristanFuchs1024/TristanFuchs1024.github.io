@@ -349,12 +349,12 @@ window.SITE = {
         },
         {
           when: { en: 'Apr 2024 – Jul 2024', ja: '2024年4月 – 2024年7月' },
-          title: { en: 'Teaching Assistant — 学問論 (first-year general education course)', ja: 'TA 学問論' },
+          title: { en: 'Teaching Assistant — 学問論', ja: 'TA 学問論' },
           meta: { en: 'General Education, Tohoku University', ja: '東北大学 全学教育' }
         },
         {
           when: { en: 'Apr 2022 – Mar 2023', ja: '2022年4月 – 2023年3月' },
-          title: { en: 'Vice President, 物理の会 (“Butsuri no Kai”, physics seminar society)', ja: 'ゼミサークル「物理の会」副代表' },
+          title: { en: 'Vice President, 物理の会 (physics seminar society)', ja: 'ゼミサークル「物理の会」副代表' },
           meta: { en: 'Tohoku University', ja: '東北大学' }
         }
       ]
