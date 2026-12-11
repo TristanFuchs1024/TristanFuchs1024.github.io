@@ -196,7 +196,7 @@ html[data-lang="ja"] .entry{grid-template-columns:10rem 1fr}
 .callout-label{font-size:.7rem; font-weight:900; letter-spacing:.1em; text-transform:uppercase; color:var(--teal-dark)}
 .callout a{font-weight:700}
 
-footer.site-foot{border-top:3px solid var(--rule); padding-top:1.25rem; color:var(--muted); font-size:.85rem}
+footer.site-foot{padding-top:1.25rem; color:var(--muted); font-size:.85rem}
 .site-foot .foot-updated{display:none}
 
 /* Back-to-top button */
