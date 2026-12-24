@@ -173,7 +173,7 @@ window.SITE = {
               id: 'pres-cds2026',
               when: { en: 'Dec 2026', ja: '2026年12月' },
               title: 'コヒーレンス長と磁場侵入長の微視的計算手法の開発と応用',
-              badges: [POSTER, UPCOMING],
+              badges: [POSTER],
               meta: ME_JA + '、河村光晶、野本拓也、渡邉光、有田亮太郎 — 学術変革領域研究(A)「相関設計で挑む量子創発」2026年領域会議（東京大学 本郷キャンパス 武田ホール）'
             },
             {
@@ -284,7 +284,9 @@ window.SITE = {
           meta: { en: 'Department of Physics, Graduate School of Science, The University of Tokyo' },   // 英語ページのみ
           notes: [
             { en: 'Supervisor: <a href="https://arita-lab.phys.s.u-tokyo.ac.jp/index_en.html" target="_blank" rel="noopener">Ryotaro Arita</a>',
-              ja: '指導教員：<a href="https://arita-lab.phys.s.u-tokyo.ac.jp/index.html" target="_blank" rel="noopener">有田亮太郎</a>' }
+              ja: '指導教員：<a href="https://arita-lab.phys.s.u-tokyo.ac.jp/index.html" target="_blank" rel="noopener">有田亮太郎</a>' },
+            { en: 'Development and application of microscopic methods for calculating coherence length and magnetic penetration depth',
+              ja: '修士論文：コヒーレンス長と磁場侵入長の微視的計算手法の開発と応用' }
           ]
         },
         {
