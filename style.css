@@ -9,6 +9,11 @@
   src:url(assets/fonts/NotoSansSC-subset.woff2?v=20261110) format("woff2");
   unicode-range:U+6C49, U+8BD5, U+8BED;
 }
+@font-face{  /* 後から足した字（担・当）。NotoSansJP-subset を作り直すときは、そちらに含めて消してよい */
+  font-family:"Noto Sans JP Subset"; font-style:normal; font-weight:400 900; font-display:swap;
+  src:url(assets/fonts/NotoSansJP-subset-ext.woff2?v=20261231) format("woff2");
+  unicode-range:U+5F53, U+62C5;
+}
 
 /* ---------- Design tokens (スライドの配色に合わせています) ---------- */
 :root{

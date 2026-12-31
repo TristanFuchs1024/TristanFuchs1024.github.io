@@ -334,9 +334,9 @@ window.SITE = {
           title: { en: 'Student Staff Lead — Nagase Brothers Inc.', ja: '教務研究員リーダー 株式会社ナガセ' },
           notes: [
             { en: 'Oct 2024 – present: development of internal automation tools at Yotsuya Otsuka',
-              ja: '2024年10月 – 現在：四谷大塚での業務自動化ツール開発' },
+              ja: '2024年10月 – 現在：四谷大塚にて業務自動化ツールの開発を担当' },
             { en: 'Dec 2023 – Mar 2026: project management at Toshin Digital University',
-              ja: '2023年12月 – 2026年3月：東進デジタルユニバーシティでのプロジェクト管理' }
+              ja: '2023年12月 – 2026年3月：東進デジタルユニバーシティにてプロジェクト管理を担当' }
           ]
         },
         {
